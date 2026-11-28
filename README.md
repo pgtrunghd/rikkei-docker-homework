@@ -29,4 +29,6 @@ Container `quickbite-db` đã chạy thành công từ image `postgres:15-alpine
 
 Kết quả lệnh thực tế: [verification.txt](homework/session_02/exercise_01/verification.txt).
 
-Còn bước chụp terminal hiển thị `docker ps` và lưu ảnh tại `homework/session_02/exercise_01/db_status.png` theo yêu cầu đề bài.
+Ảnh terminal chạy `docker ps` theo yêu cầu đề bài:
+
+![Container quickbite-db đang hoạt động](homework/session_02/exercise_01/db_status.png)
