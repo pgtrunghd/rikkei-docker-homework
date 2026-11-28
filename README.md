@@ -23,8 +23,10 @@ Kết quả cần có: container `quickbite-db` trạng thái `Up`, cổng `0.0.
 
 Có thể chạy script: `bash homework/session_02/exercise_01/run.sh`.
 
-### Trạng thái thực hiện
+### Kết quả thực hiện
 
-Image đã tải và container đã tạo. Chưa chạy thành công vì PostgreSQL 18 trên máy đang chiếm cổng 5432. Cần dừng dịch vụ đó bằng quyền quản trị, sau đó chạy script trên.
+Container `quickbite-db` đã chạy thành công từ image `postgres:15-alpine`, cổng `0.0.0.0:5432->5432/tcp`. Lệnh `pg_isready` trả về `accepting connections`.
 
-Sau khi chạy thành công, chụp terminal hiển thị `docker ps` và lưu ảnh tại `homework/session_02/exercise_01/db_status.png`. Ảnh này chưa được tạo.
+Kết quả lệnh thực tế: [verification.txt](homework/session_02/exercise_01/verification.txt).
+
+Còn bước chụp terminal hiển thị `docker ps` và lưu ảnh tại `homework/session_02/exercise_01/db_status.png` theo yêu cầu đề bài.

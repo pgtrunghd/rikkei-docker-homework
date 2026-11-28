@@ -1,0 +1,10 @@
+$ docker ps --filter name=^/quickbite-db$
+CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS          PORTS                                         NAMES
+596163b3eb56   postgres:15-alpine   "docker-entrypoint.s…"   8 minutes ago   Up 15 seconds   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp   quickbite-db
+
+$ docker images postgres:15-alpine
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+postgres:15-alpine   e18480a22d6e        409MB          114MB   U    
+
+$ docker exec quickbite-db pg_isready -U postgres
+/run/postgresql:5432 - accepting connections
