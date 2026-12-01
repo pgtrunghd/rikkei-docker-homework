@@ -1,0 +1,40 @@
+services:
+  backend:
+    image: storex-backend:v3
+    build: ./backend
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-18082}:8080"
+    environment:
+      DB_HOST: ${DB_HOST:-postgres}
+      DB_USER: ${DB_USER:?Set DB_USER in .env}
+      DB_PASS: ${DB_PASS:?Set DB_PASS in .env}
+      SPRING_DATASOURCE_URL: jdbc:postgresql://${DB_HOST:-postgres}:5432/${DB_NAME:?Set DB_NAME in .env}
+      SPRING_DATASOURCE_USERNAME: ${DB_USER:?Set DB_USER in .env}
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASS:?Set DB_PASS in .env}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - storex-net
+  postgres:
+    image: postgres:13
+    environment:
+      POSTGRES_DB: ${DB_NAME:?Set DB_NAME in .env}
+      POSTGRES_USER: ${DB_USER:?Set DB_USER in .env}
+      POSTGRES_PASSWORD: ${DB_PASS:?Set DB_PASS in .env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - storex-net
+networks:
+  storex-net:
+    name: storex-net
+    driver: bridge
+volumes:
+  postgres_data:

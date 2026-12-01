@@ -1,0 +1,4 @@
+PASS: backend connects to PostgreSQL on storex-net.
+PASS: PostgreSQL has no published host ports.
+PASS: both services use only storex-net.
+PASS: .env ignored and not tracked by Git.
