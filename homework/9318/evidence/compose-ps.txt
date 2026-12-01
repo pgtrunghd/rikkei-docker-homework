@@ -1,0 +1,3 @@
+NAME                    IMAGE                   COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+storex9318-backend-1    storex-backend:latest   "java -jar app.jar"      backend    18 seconds ago   Up 17 seconds             0.0.0.0:18080->8080/tcp, [::]:18080->8080/tcp
+storex9318-postgres-1   postgres:13             "docker-entrypoint.s…"   postgres   38 seconds ago   Up 37 seconds (healthy)   5432/tcp

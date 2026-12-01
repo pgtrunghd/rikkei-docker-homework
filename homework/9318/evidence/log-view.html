@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>StoreX connection evidence</title><style>body{background:#101820;color:#d8eee4;font:16px monospace;padding:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}</style><h2>StoreX — actual execution logs</h2><pre>Docker Compose - StoreX - Homework 9318
+
+$ docker compose -p storex9318 logs backend
+backend-1  | 2026-12-01T13:32:28.440Z  INFO 1 --- [           main] com.storex.StorexApplication             : Started StorexApplication in 0.842 seconds (process running for 1.018)
+backend-1  | 2026-12-01T13:32:28.442Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+backend-1  | 2026-12-01T13:32:28.478Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5261ec9
+backend-1  | 2026-12-01T13:32:28.479Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+backend-1  | 2026-12-01T13:32:28.483Z  INFO 1 --- [           main] com.storex.StorexApplication             : DATABASE CONNECTION SUCCESS: url=jdbc:postgresql://postgres:5432/storex, database=storex, user=postgres
+
+$ curl http://localhost:18080/db-check
+Database connection successful: storex</pre>
