@@ -1,0 +1,2 @@
+PASS: PostgreSQL and Redis ready; backend connects to both.
+PASS: PostgreSQL container recreated; database row preserved after down/up.

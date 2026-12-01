@@ -1,0 +1,29 @@
+backend-1  |
+backend-1  |   .   ____          _            __ _ _
+backend-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+backend-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+backend-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+backend-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+backend-1  |  =========|_|==============|___/=/_/_/_/
+backend-1  |
+backend-1  |  :: Spring Boot ::                (v3.5.0)
+backend-1  |
+backend-1  | 2026-12-01T13:48:39.814Z  INFO 1 --- [           main] com.storex.StorexApplication             : Starting StorexApplication v1.0.0 using Java 17.0.21.1 with PID 1 (/app/app.jar started by root in /app)
+backend-1  | 2026-12-01T13:48:39.816Z  INFO 1 --- [           main] com.storex.StorexApplication             : No active profile set, falling back to 1 default profile: "default"
+backend-1  | 2026-12-01T13:48:40.109Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+backend-1  | 2026-12-01T13:48:40.117Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+backend-1  | 2026-12-01T13:48:40.130Z  INFO 1 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 Redis repository interfaces.
+backend-1  | 2026-12-01T13:48:40.339Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+backend-1  | 2026-12-01T13:48:40.343Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+backend-1  | 2026-12-01T13:48:40.343Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+backend-1  | 2026-12-01T13:48:40.353Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+backend-1  | 2026-12-01T13:48:40.353Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 501 ms
+backend-1  | 2026-12-01T13:48:40.683Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+backend-1  | 2026-12-01T13:48:40.691Z  INFO 1 --- [           main] com.storex.StorexApplication             : Started StorexApplication in 1.072 seconds (process running for 1.38)
+backend-1  | 2026-12-01T13:48:40.694Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+backend-1  | 2026-12-01T13:48:40.733Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@762bf32d
+backend-1  | 2026-12-01T13:48:40.734Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+backend-1  | 2026-12-01T13:48:40.889Z  INFO 1 --- [           main] com.storex.StorexApplication             : DEPENDENCIES READY: {database=storex_db, redis=PONG}
+backend-1  | 2026-12-01T13:48:46.490Z  INFO 1 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+backend-1  | 2026-12-01T13:48:46.490Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+backend-1  | 2026-12-01T13:48:46.491Z  INFO 1 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

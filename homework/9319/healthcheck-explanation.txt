@@ -1,0 +1,11 @@
+BÀI 2 — HEALTHCHECK, DEPENDS_ON VÀ VOLUME
+
+1. PostgreSQL: pg_isready -U admin -d storex_db kiểm tra server có nhận kết nối hay chưa. Exit code 0 là thành công. Đây là kiểm tra readiness của server, không thay thế kiểm tra xác thực hoặc truy vấn nghiệp vụ; backend mẫu còn chạy SELECT current_database() để kiểm tra kết nối thật.
+
+2. Redis: redis-cli ping trả PONG khi Redis sẵn sàng. Healthcheck chạy ngay trong container Redis.
+
+3. interval: 5s kiểm tra mỗi 5 giây; timeout: 3s giới hạn thời gian một lần kiểm tra; retries: 20 là số lần thất bại liên tiếp để đánh dấu unhealthy. start_period cho phép thời gian khởi tạo ban đầu, các lần thất bại trong khoảng này không được tính vào ngưỡng retries.
+
+4. depends_on dạng danh sách chỉ đợi container khởi động. Dạng dài condition: service_healthy đợi healthcheck của cả postgres và redis thành công trước khi Compose khởi động backend. Điều kiện này kiểm soát giai đoạn khởi động; không tự giám sát hay khởi động lại backend khi dependency hỏng về sau. Ứng dụng thực tế vẫn cần xử lý retry/reconnect.
+
+5. postgres_data là named volume, mount vào /var/lib/postgresql/data của PostgreSQL 13. Dữ liệu nằm ngoài writable layer của container, nên docker compose down rồi up lại vẫn giữ dữ liệu khi sử dụng cùng project name. Không dùng down -v vì tùy chọn đó xóa volume và dữ liệu. Phải dùng đúng thư mục dữ liệu theo phiên bản PostgreSQL.
