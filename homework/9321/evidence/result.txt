@@ -1,0 +1,3 @@
+PASS: nginx -t; /users/ and /products/ route correctly.
+PASS: path prefix stripped; query preserved; slash redirect verified.
+PASS: only proxy has a published host port.

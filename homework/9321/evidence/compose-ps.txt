@@ -1,0 +1,4 @@
+NAME                           IMAGE                                                                     COMMAND                  SERVICE           CREATED          STATUS                    PORTS
+storex9321-nginx_proxy-1       nginx:alpine                                                              "/docker-entrypoint.…"   nginx_proxy       25 seconds ago   Up 19 seconds             127.0.0.1:80->80/tcp
+storex9321-product_service-1   sha256:bafe86b7fce71b0cce2b0df6f87d1d6bf1647722e580a3dfb4617e128da4e0a2   "python -u server.py"    product_service   25 seconds ago   Up 24 seconds (healthy)   
+storex9321-user_service-1      sha256:23b7617a48f6b15cee4c865e37371482dfcb3f7b0f9e0c62ff462f6c1c626eb3   "python -u server.py"    user_service      25 seconds ago   Up 24 seconds (healthy)   

@@ -1,0 +1,50 @@
+[
+  {
+    "request": "/users/",
+    "response": {
+      "service": "user_service",
+      "path": "/",
+      "query": ""
+    }
+  },
+  {
+    "request": "/users/42?source=proxy",
+    "response": {
+      "service": "user_service",
+      "path": "/42",
+      "query": "source=proxy"
+    }
+  },
+  {
+    "request": "/users?page=2",
+    "response": {
+      "service": "user_service",
+      "path": "/",
+      "query": "page=2"
+    }
+  },
+  {
+    "request": "/products/",
+    "response": {
+      "service": "product_service",
+      "path": "/",
+      "query": ""
+    }
+  },
+  {
+    "request": "/products/42?source=proxy",
+    "response": {
+      "service": "product_service",
+      "path": "/42",
+      "query": "source=proxy"
+    }
+  },
+  {
+    "request": "/products?page=2",
+    "response": {
+      "service": "product_service",
+      "path": "/",
+      "query": "page=2"
+    }
+  }
+]

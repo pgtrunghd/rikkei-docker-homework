@@ -1,0 +1,52 @@
+product_service-1  | 127.0.0.1 - - [01/Dec/2026 13:55:25] "GET /health HTTP/1.1" 200 -
+product_service-1  | 127.0.0.1 - - [01/Dec/2026 13:55:30] "GET /health HTTP/1.1" 200 -
+product_service-1  | 127.0.0.1 - - [01/Dec/2026 13:55:35] "GET /health HTTP/1.1" 200 -
+product_service-1  | 127.0.0.1 - - [01/Dec/2026 13:55:40] "GET /health HTTP/1.1" 200 -
+product_service-1  | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET / HTTP/1.1" 200 -
+product_service-1  | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET /42?source=proxy HTTP/1.1" 200 -
+product_service-1  | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET /?page=2 HTTP/1.1" 200 -
+nginx_proxy-1      | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+nginx_proxy-1      | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+nginx_proxy-1      | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+nginx_proxy-1      | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+nginx_proxy-1      | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+nginx_proxy-1      | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+nginx_proxy-1      | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+nginx_proxy-1      | /docker-entrypoint.sh: Configuration complete; ready for start up
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: using the "epoll" event method
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: nginx/1.31.10
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0)
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: OS: Linux 7.0.14-linuxkit
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker processes
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 21
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 22
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 23
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 24
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 25
+user_service-1     | 127.0.0.1 - - [01/Dec/2026 13:55:25] "GET /health HTTP/1.1" 200 -
+user_service-1     | 172.26.0.4 - - [01/Dec/2026 13:55:26] "GET / HTTP/1.1" 200 -
+user_service-1     | 172.26.0.4 - - [01/Dec/2026 13:55:26] "GET /42?source=proxy HTTP/1.1" 200 -
+user_service-1     | 127.0.0.1 - - [01/Dec/2026 13:55:30] "GET /health HTTP/1.1" 200 -
+user_service-1     | 127.0.0.1 - - [01/Dec/2026 13:55:35] "GET /health HTTP/1.1" 200 -
+user_service-1     | 127.0.0.1 - - [01/Dec/2026 13:55:40] "GET /health HTTP/1.1" 200 -
+user_service-1     | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET / HTTP/1.1" 200 -
+user_service-1     | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET /42?source=proxy HTTP/1.1" 200 -
+user_service-1     | 172.26.0.4 - - [01/Dec/2026 13:55:44] "GET /?page=2 HTTP/1.1" 200 -
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 26
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 27
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 28
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 29
+nginx_proxy-1      | 2026/12/01 13:55:25 [notice] 1#1: start worker process 30
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:26 +0000] "GET /users/ HTTP/1.1" 200 53 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:26 +0000] "GET /users/42?source=proxy HTTP/1.1" 200 67 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:26 +0000] "GET /users?page=2 HTTP/1.1" 308 172 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /users/ HTTP/1.1" 200 53 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /users/42?source=proxy HTTP/1.1" 200 67 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /users?page=2 HTTP/1.1" 308 172 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /users/?page=2 HTTP/1.1" 200 59 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /products/ HTTP/1.1" 200 56 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /products/42?source=proxy HTTP/1.1" 200 70 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /products?page=2 HTTP/1.1" 308 172 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /products/?page=2 HTTP/1.1" 200 62 "-" "Python-urllib/3.9" "-"
+nginx_proxy-1      | 172.26.0.1 - - [01/Dec/2026:13:55:44 +0000] "GET /unknown HTTP/1.1" 404 154 "-" "Python-urllib/3.9" "-"

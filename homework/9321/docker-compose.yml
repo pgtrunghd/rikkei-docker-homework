@@ -1,0 +1,43 @@
+services:
+  nginx_proxy:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:${PROXY_PORT:-80}:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      user_service:
+        condition: service_healthy
+      product_service:
+        condition: service_healthy
+    networks:
+      - storex-net
+  user_service:
+    image: storex-user:latest
+    build: ./backend
+    environment:
+      SERVICE_NAME: user_service
+      PORT: "8081"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8081/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - storex-net
+  product_service:
+    image: storex-product:latest
+    build: ./backend
+    environment:
+      SERVICE_NAME: product_service
+      PORT: "8082"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8082/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - storex-net
+networks:
+  storex-net:
+    driver: bridge
