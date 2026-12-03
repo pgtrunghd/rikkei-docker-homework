@@ -1,0 +1,4 @@
+PASS quickbite-user-service:latest GET /health -> {"status":"UP","service":"user-service"}
+PASS quickbite-restaurant-service:latest GET /health -> {"service":"restaurant-service","status":"UP"}
+PASS quickbite-order-service:latest GET /health -> {"status":"UP","service":"order-service"}
+PASS quickbite-notification-service:latest GET /health -> {"service":"notification-service","status":"UP"}

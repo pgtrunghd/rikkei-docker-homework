@@ -1,0 +1,5 @@
+$ docker images | grep quickbite
+quickbite-notification-service   latest      010a2084956c   305MB
+quickbite-order-service          latest      087b6958a9a8   305MB
+quickbite-restaurant-service     latest      8d36c032c9a2   305MB
+quickbite-user-service           latest      d5600631a953   305MB
