@@ -42,4 +42,6 @@ Database và mạng external tiếp tục tồn tại độc lập.
 
 ## Bằng chứng
 
-Kết quả thực tế: compose-ps.txt, verification.txt và network-inspect.json. Ảnh terminal theo đề cần lưu tại compose_up.png; chưa có ảnh chụp khi tạo bài.
+Kết quả thực tế: compose-ps.txt, verification.txt và network-inspect.json. Ảnh chụp Terminal thực tế do người dùng cung cấp, hiển thị đủ 4 container healthy và các cổng 8081–8084:
+
+![Docker Compose đang chạy](compose_up.png)
