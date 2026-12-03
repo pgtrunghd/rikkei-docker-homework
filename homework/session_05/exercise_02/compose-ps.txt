@@ -1,0 +1,6 @@
+$ docker compose ps
+NAME                                         IMAGE                                   COMMAND               SERVICE                  CREATED          STATUS                    PORTS
+quickbite-project-quickbite-notification-1   quickbite-notification-service:latest   "java -jar app.jar"   quickbite-notification   22 seconds ago   Up 20 seconds (healthy)   0.0.0.0:8084->8084/tcp, [::]:8084->8084/tcp
+quickbite-project-quickbite-order-1          quickbite-order-service:latest          "java -jar app.jar"   quickbite-order          22 seconds ago   Up 19 seconds (healthy)   0.0.0.0:8083->8083/tcp, [::]:8083->8083/tcp
+quickbite-project-quickbite-restaurant-1     quickbite-restaurant-service:latest     "java -jar app.jar"   quickbite-restaurant     22 seconds ago   Up 20 seconds (healthy)   0.0.0.0:8082->8082/tcp, [::]:8082->8082/tcp
+quickbite-project-quickbite-user-1           quickbite-user-service:latest           "java -jar app.jar"   quickbite-user           22 seconds ago   Up 20 seconds (healthy)   0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp

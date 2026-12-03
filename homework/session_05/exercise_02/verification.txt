@@ -1,0 +1,5 @@
+PASS: 4 running, healthy backend containers; external quickbite-net includes database and all backends.
+PASS http://127.0.0.1:8081/health/database -> {"database": "postgres", "result": 1, "service": "user-service"}
+PASS http://127.0.0.1:8082/health/database -> {"database": "postgres", "service": "restaurant-service", "result": 1}
+PASS http://127.0.0.1:8083/health/database -> {"service": "order-service", "result": 1, "database": "postgres"}
+PASS http://127.0.0.1:8084/health/database -> {"result": 1, "database": "postgres", "service": "notification-service"}

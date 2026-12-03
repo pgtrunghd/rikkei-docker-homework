@@ -7,6 +7,10 @@ group = 'com.quickbite'
 version = '0.0.1-SNAPSHOT'
 java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
 repositories { mavenCentral() }
-dependencies { implementation 'org.springframework.boot:spring-boot-starter-web' }
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-jdbc'
+    runtimeOnly 'org.postgresql:postgresql'
+}
 tasks.named('bootJar') { archiveFileName = 'app.jar' }
 tasks.named('jar') { enabled = false }

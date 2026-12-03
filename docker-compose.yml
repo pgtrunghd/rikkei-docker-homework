@@ -1,0 +1,94 @@
+name: quickbite-project
+services:
+  quickbite-user:
+    image: quickbite-user-service:latest
+    platform: linux/amd64
+    build:
+      context: ./user-service
+    ports:
+      - "8081:8081"
+    environment:
+      SERVER_PORT: "8081"
+      SPRING_DATASOURCE_URL: jdbc:postgresql://quickbite-db:5432/postgres
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: "12345678"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.postgresql.Driver
+    networks:
+      - quickbite-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8081/health/database"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  quickbite-restaurant:
+    image: quickbite-restaurant-service:latest
+    platform: linux/amd64
+    build:
+      context: ./restaurant-service
+    ports:
+      - "8082:8082"
+    environment:
+      SERVER_PORT: "8082"
+      SPRING_DATASOURCE_URL: jdbc:postgresql://quickbite-db:5432/postgres
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: "12345678"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.postgresql.Driver
+    networks:
+      - quickbite-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8082/health/database"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  quickbite-order:
+    image: quickbite-order-service:latest
+    platform: linux/amd64
+    build:
+      context: ./order-service
+    ports:
+      - "8083:8083"
+    environment:
+      SERVER_PORT: "8083"
+      SPRING_DATASOURCE_URL: jdbc:postgresql://quickbite-db:5432/postgres
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: "12345678"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.postgresql.Driver
+    networks:
+      - quickbite-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8083/health/database"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+  quickbite-notification:
+    image: quickbite-notification-service:latest
+    platform: linux/amd64
+    build:
+      context: ./notification-service
+    ports:
+      - "8084:8084"
+    environment:
+      SERVER_PORT: "8084"
+      SPRING_DATASOURCE_URL: jdbc:postgresql://quickbite-db:5432/postgres
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: "12345678"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: org.postgresql.Driver
+    networks:
+      - quickbite-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8084/health/database"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+
+networks:
+  quickbite-net:
+    name: quickbite-net
+    external: true

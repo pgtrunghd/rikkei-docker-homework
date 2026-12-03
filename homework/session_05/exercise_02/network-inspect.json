@@ -1,0 +1,80 @@
+[
+  {
+    "Name": "quickbite-net",
+    "Id": "d93af98c81c1e5b3f310e1f29f6fb30f6084604bde0f2b077bc5ccda872d557d",
+    "Created": "2026-12-03T15:00:19.233400347Z",
+    "Scope": "local",
+    "Driver": "bridge",
+    "EnableIPv4": true,
+    "EnableIPv6": false,
+    "IPAM": {
+      "Driver": "default",
+      "Options": {},
+      "Config": [
+        {
+          "Subnet": "172.26.0.0/16",
+          "Gateway": "172.26.0.1"
+        }
+      ]
+    },
+    "Internal": false,
+    "Attachable": false,
+    "Ingress": false,
+    "ConfigFrom": {
+      "Network": ""
+    },
+    "ConfigOnly": false,
+    "Options": {
+      "com.docker.network.enable_ipv4": "true",
+      "com.docker.network.enable_ipv6": "false"
+    },
+    "Labels": {},
+    "Containers": {
+      "4ee448410c1a0d646549e8f44a15e863c4172820ade09574b8827302471b7024": {
+        "Name": "quickbite-project-quickbite-restaurant-1",
+        "EndpointID": "c8e5c21cfd636a7a69880767af676b0d5ac5fbbf1d5d5dfd985ace94b532a98d",
+        "MacAddress": "be:9c:55:64:9e:04",
+        "IPv4Address": "172.26.0.5/16",
+        "IPv6Address": ""
+      },
+      "5312a1a09fbc838bed6c473eb156d30f7266b3dc2dedda2cc41da407750fb9f0": {
+        "Name": "quickbite-project-quickbite-order-1",
+        "EndpointID": "45b46ae8fd6122b5f63e094419715221901a30a123dd2f4863f523f926dfb7eb",
+        "MacAddress": "32:5f:de:6b:be:95",
+        "IPv4Address": "172.26.0.6/16",
+        "IPv6Address": ""
+      },
+      "596163b3eb56087348a93a8309d1f80f9dbb0cfecab0cfefeff1ca9dbe0256fc": {
+        "Name": "quickbite-db",
+        "EndpointID": "7b0f26a52524ef36dc33e60f7a7bace9c7262daef4fc971337096cdaf5f84c7d",
+        "MacAddress": "de:cd:0f:52:8b:6f",
+        "IPv4Address": "172.26.0.2/16",
+        "IPv6Address": ""
+      },
+      "c8a59d0854ab41f5255ebe77bc78af6ae0ad486d4d3d2381058925f2092f7588": {
+        "Name": "quickbite-project-quickbite-user-1",
+        "EndpointID": "03de2bfbc823074f94a8f4166abfa462550f7dc4561128291317371324a87c68",
+        "MacAddress": "ca:3b:30:e4:54:97",
+        "IPv4Address": "172.26.0.4/16",
+        "IPv6Address": ""
+      },
+      "e160a43a18633122dbbfc3c1babe5f02ce2759afec24c77a19135fcf4c861525": {
+        "Name": "quickbite-project-quickbite-notification-1",
+        "EndpointID": "acdda9d4d0fb6e60eded0112946b626dcd9a88dfff34a3bd5671ac8bccb8a20d",
+        "MacAddress": "86:30:e6:65:02:97",
+        "IPv4Address": "172.26.0.3/16",
+        "IPv6Address": ""
+      }
+    },
+    "Status": {
+      "IPAM": {
+        "Subnets": {
+          "172.26.0.0/16": {
+            "IPsInUse": 8,
+            "DynamicIPsAvailable": 65528
+          }
+        }
+      }
+    }
+  }
+]
