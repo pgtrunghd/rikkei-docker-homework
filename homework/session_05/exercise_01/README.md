@@ -33,4 +33,6 @@ Kết quả thực tế lưu trong verification.txt; ảnh terminal lưu trong b
 
 Máy thực hiện là Apple Silicon. Tag nền yêu cầu không có manifest ARM phù hợp tại thời điểm build, nên script build image cho linux/amd64; Docker Desktop chạy bằng mô phỏng.
 
-Lưu ý bằng chứng: build_images.png là ảnh dựng từ đầu ra lệnh thực tế trong verification.txt, không phải ảnh chụp ứng dụng Terminal. Cần thay bằng ảnh chụp terminal nếu giảng viên yêu cầu đúng hình thức đó.
+Ảnh chụp Terminal thực tế do người dùng cung cấp, hiển thị đủ 4 image với tag latest:
+
+![Kết quả build 4 Docker image](build_images.png)
